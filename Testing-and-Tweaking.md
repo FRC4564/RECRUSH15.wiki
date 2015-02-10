@@ -1,5 +1,6 @@
 ### Robot
-**RobotInit** - Determine when each subsystem should be enabled.* Both carriage and lift inits should be done by Autonomous script, to control when these movements occur.
+**RobotInit** - Determine when each subsystem should be enabled.
+* Both carriage and lift inits should be done by Autonomous script, to control when these movements occur.
 * TeleOp should do these inits if not already done
 * When should compressor start?  On robotInit?  Will it intefere with the Gyro calibration?
 
