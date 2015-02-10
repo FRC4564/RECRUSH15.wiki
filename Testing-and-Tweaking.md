@@ -21,30 +21,38 @@
 * How do we manage the 6" step.  Should Level 1 be high enough for step?
 * Test FreeMove method
 * Test level 0 for proper drag resistance
-* Should we increase lift speed MAX_IPS?  Don't sacrifice stability
+* Should we increase lift speed MAX_IPS?  Don't sacrifice stability. Retune PID as necessary.
 
 ### Claw
 **Carriage**
-*Test limit switch
-*Test carriage init
-*Test distance measure accuracy of encoder
-*Determine lower limit distance and code to it for safe travel
-*Determine "safe" height for when hand is in non-horizontal.
-*Test code for "safe" height automatic adjustment
-*Determine "safe" max height for when forebar is up.  
-*Code to force carriage into "safe" position for forebar.
+* Test limit switch
+* Test carriage init
+* Test distance measure accuracy of encoder
+* Determine lower limit distance and code to it for safe travel
+* Determine "safe" height for when hand is in non-horizontal.
+* Test code for "safe" height automatic adjustment
+* Determine "safe" max height for when forebar is up.  
+* Code to force carriage into "safe" position for forebar.
 
 **Mast**
-*Noticed false double toggles. Is toggle best solution, or would In/Out dedicated buttons be better?
+* Noticed false double toggles. Is toggle best solution, or would In/Out dedicated buttons be better?
 
 **Forebar**
-*Retest when new solenoid arrives
-*Test that robot stays below max height when forebar goes up (carriage automatically adjusts).
+* Retest when new solenoid arrives
+* Test that robot stays below max height when forebar goes up (carriage automatically adjusts).
 
 **Wrist**
-*How do we sense orientation?  2 or 3 Limit switches?  Need potentiometer?
-*What controls make sense? Left/Right triggers (variable speed) or bumpers (full speed only)
-*Can we test without limit protection in place?
+* How do we sense orientation?  2 or 3 Limit switches?  Need potentiometer?
+* What controls make sense? Left/Right triggers (variable speed) or bumpers (full speed only)
+* Can we test without limit protection in place?
 
 **Hand**
-*Test open and close.
+* Test open and close.
+
+###Auto Mode###
+* What commands are not yet coded?  Consider each subsystem functions.
+* Verify each Command has a subsystem method available.
+* Test each Command.  Consider building a long with all commands and 5 second wait between them.
+* What Inits should autonomous perform? This is most important for Lift and Carriage, but includes Gyro. Be sure Teleop is ready to go.
+* Load playbook from file
+* Learn how to SSH into roboRIO
