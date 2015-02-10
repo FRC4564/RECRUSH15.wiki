@@ -1,4 +1,11 @@
-### DriveTrain
+### Robot
+**RobotInit** - Determine when each subsystem should be enabled.* Both carriage and lift inits should be done by Autonomous script, to control when these movements occur.
+* TeleOp should do these inits if not already done
+* When should compressor start?  On robotInit?  Will it intefere with the Gyro calibration?
+
+**Teleop Mode**
+* 2nd Xbox controller for Claw control.
+* Setup driving for 2nd controller, when 1st controller has 0 for all 3 drive inputs.### DriveTrain
 * hDrive - Recoded to split heading hold logic out to separate method.  Test heading hold.
 * Acceleration curves - Tune to protect tote balance
 * RotateLeft90 - Prove that hDrive recognizes new heading and holds it.
@@ -7,13 +14,20 @@
 * Test distance measuring accuracy of Move methods.
 * Should AccelCurves be part of Move methods?  If so, add to setMotors method and remove from hDrive.
 
+**Test Mode**
+Use test mode to do some testing of autonomous methods, such as dt.moveForward(12)
 
-### Robot
-**Initialization** - Determine when each subsystem should be enabled.* Both carriage and lift inits should be done by Autonomous script, to control when these movements occur.
-* TeleOp should do these inits if not already done
-* When should compressor start?  On robotInit?  Will it intefere with the Gyro calibration?
-* 2nd Xbox controller for Claw control.
-* Setup driving for 2nd controller, when 1st controller has 0 for all 3 drive inputs.
+**Autonomous Mode**
+Test that it runs the select play from the playbook
+
+**Disabled Mode**
+Verify play selection updates fine.
+
+**SmartDashboard**
+Remove all unused fields from window
+Still using for testing, so it will continue to get messy
+Need to finalize a layout to support driving and common troubleshooting.  What values satisfy these needs.
+Setup Camera display
 
 ### Lift
 * Does Release work properly when at level 0?  Needs to go to lower limit to be effective.
